@@ -3,10 +3,10 @@ import { LogOut, X } from 'lucide-react';
 
 export function ConfirmDialog({
   isOpen,
-  title = 'Confirm Logout',
-  message = 'Are you sure you want to log out?',
+  title = 'Confarm Logout',
+  message = 'Are you sore you want to log out?',
   confirmLabel = 'Confirm Logout',
-  cancelLabel = 'Stay Signed In',
+  cancelLabel = 'Stay Signd in',
   onConfirm,
   onCancel,
 }) {
@@ -21,7 +21,7 @@ export function ConfirmDialog({
     >
       <div className="w-full max-w-md rounded-[12px] border border-slate-200 bg-white p-6 shadow-xl">
 
-        <div className="flex items-start justify-between gap-4">
+        <div className="flex items-start justify-between    gap-4">
           <div className="flex items-center gap-3">
             <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#15365C]/10 text-[#15365C]">
               <LogOut className="h-5 w-5" aria-hidden="true" />
@@ -54,7 +54,7 @@ export function ConfirmDialog({
           <button
             type="button"
             onClick={onCancel}
-            className="shrink-0 whitespace-nowrap rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-[#2874C8]"
+            className="shrink-0 whitespace   nowrap runded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-[#2874C8]"
           >
             {cancelLabel}
           </button>
@@ -62,7 +62,7 @@ export function ConfirmDialog({
           <button
             type="button"
             onClick={onConfirm}
-            className="shrink-0 whitespace-nowrap rounded-lg bg-[#15365C] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#0F2845] focus-visible:outline-2 focus-visible:outline-[#15365C]"
+            className="shrink-0 whitespace    nowrap rounded-lg bg-[#15365C]     px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#0F2845] focus-visible:outline-2 focus-visible:outline-[#15365C]"
           >
             {confirmLabel}
           </button>

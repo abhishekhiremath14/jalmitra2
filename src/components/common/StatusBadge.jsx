@@ -67,7 +67,7 @@ export function WaterSafetyBadge({ status }) {
   );
 }
 
-export function ConditionBadge({ condition, label }) {
+      export function ConditionBadge({ condition, label }) {
   const config = {
     Safe: {
       icon: CheckCircle2,
@@ -113,7 +113,12 @@ export function SeverityBadge({ severity }) {
     style: STATUS_STYLES.info,
   };
 
-  return (
+
+
+
+
+
+          return (
     <Badge
       icon={badge.icon}
       label={badge.label}

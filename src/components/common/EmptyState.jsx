@@ -12,7 +12,11 @@ export function EmptyState({
         {icon}
       </div>
 
-      <h3 className="font-display text-base font-semibold text-slate-900">
+
+
+
+
+    <h3 className="font-display text-base font-semibold text-slate-900">
         {title}
       </h3>
 
@@ -21,7 +25,7 @@ export function EmptyState({
       </p>
 
       {actionLabel && onAction && (
-        <button
+            <button
           type="button"
           onClick={onAction}
           className="mt-5 inline-flex shrink-0 items-center whitespace-nowrap rounded-lg bg-[#2874C8] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#1F61AC] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2874C8]"
