@@ -29,4 +29,8 @@ const readingSchema = new mongoose.Schema(
 
 readingSchema.index({ deviceId: 1, recordedAt: -1 });
 
+
+
+
+
 export default mongoose.model('Reading', readingSchema);

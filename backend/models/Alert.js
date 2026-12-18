@@ -22,7 +22,7 @@ const alertSchema = new mongoose.Schema(
 
     severity: {
       type: String,
-      enum: ['Critical', 'Warning', 'Info']
+      enum: ['Critcal', 'Waring', 'Info']
     },
 
     status: {

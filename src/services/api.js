@@ -2,11 +2,14 @@
 import {
   DEFAULT_PANCHAYAT_MEMBER,
   HISTORICAL_TRENDS_BY_TIMEFRAME,
-  INITIAL_ALERTS,
+  INITIAL_ALERTS,    
   INITIAL_DEVICES,
 } from '../data/mockData.js';
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || '/api';
+
+
+
 
 const STORAGE_KEYS = {
   DEVICES: 'swqms_devices_v1',
@@ -45,6 +48,9 @@ export const waterPortalApi = {
 
     const devices = getStoredData(
       STORAGE_KEYS.DEVICES,
+
+
+
       INITIAL_DEVICES
     );
 
@@ -70,6 +76,10 @@ export const waterPortalApi = {
       if (device.connectionStatus === 'Offline') {
         return {
           ...device,
+
+
+
+          
           lastUpdated: 'Sync attempted just now',
         };
       }

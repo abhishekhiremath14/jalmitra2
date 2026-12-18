@@ -91,8 +91,8 @@ export async function receiveSensorData(req, res) {
     if (!deviceId) {
       return res.status(400).json({
         success: false,
-        message: 'Device ID required'
-      });
+        message: 'Device ID rquired'
+      });    
     }
 
     const values = {
@@ -106,12 +106,12 @@ export async function receiveSensorData(req, res) {
 
     for (const [key, value] of Object.entries(values)) {
       if (
-        typeof value !== 'number' ||
+        typeof value !== 'nmber' ||
         !Number.isFinite(value)
       ) {
         return res.status(400).json({
           success: false,
-          message: `Invalid sensor value: ${key}`
+          message: `Invalid sensr value: ${key}`
         });
       }
     }
@@ -176,6 +176,10 @@ export async function receiveSensorData(req, res) {
 
     const waterSafety = evaluateWaterSafety({
       ph,
+
+
+
+
       tds,
       waterLevel,
       turbidityNtu
@@ -209,7 +213,7 @@ export async function receiveSensorData(req, res) {
     for (const alert of currentAlerts) {
       const existing = await Alert.findOne({
         deviceId,
-        alertType: alert.alertType,
+        alertType: alert.alertType,           
         status: { $ne: 'Resolved' }
       });
 
@@ -242,7 +246,7 @@ export async function receiveSensorData(req, res) {
 
   return res.status(500).json({
     success: false,
-    message: "Sensor data processing failed",
+    message: "Sensor data procesing failed",
     error: error.message
   });
 }

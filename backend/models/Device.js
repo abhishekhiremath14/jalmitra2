@@ -10,15 +10,24 @@ const deviceSchema = new mongoose.Schema(
       index: true
     },
 
+
+
+
+
+
+
     deviceName: {
       type: String,
-      default: 'Water Monitoring Device'
+      default: 'Water Monitorng Device'
     },
 
     location: {
       type: String,
       default: 'Anagodu, Davanagere'
     },
+
+
+
 
     district: {
       type: String,
@@ -34,6 +43,9 @@ const deviceSchema = new mongoose.Schema(
       type: String,
       default: 'Ward 1'
     },
+
+
+    
 
     deviceType: {
       type: String,
