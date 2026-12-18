@@ -1,0 +1,8 @@
+{
+  "name": "Smart Water Quality Monitoring System",
+  "description": "Smart Monitoring, Safe Drinking Water, Healthy Villages. Gram Panchayat IoT water quality monitoring portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

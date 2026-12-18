@@ -1,0 +1,8 @@
+src/components/common/LoadingSkeleton.jsx:2:export const TableSkeleton = ({ rows = 5, columns = 5 }) => {
+src/pages/DashboardPage.jsx:19:  CardGridSkeleton
+src/pages/DashboardPage.jsx:20:} from '@/components/common/LoadingSkeleton';
+src/pages/DashboardPage.jsx:126:        <CardGridSkeleton count={4} />
+src/pages/DashboardPage.jsx:127:        <CardGridSkeleton count={4} />
+src/pages/DevicesPage.jsx:5:import { TableSkeleton } from '../components/common/LoadingSkeleton.jsx';
+src/pages/DevicesPage.jsx:64:    return <TableSkeleton rows={7} cols={7} />;
+src/pages/AlertsPage.jsx:86:    return <TableSkeleton rows={6} cols={7} />;
